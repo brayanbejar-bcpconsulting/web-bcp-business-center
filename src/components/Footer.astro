@@ -1,0 +1,81 @@
+---
+
+---
+
+<footer class="bg-[#111111] border-t border-white/5 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+      <div class="md:col-span-2">
+        <a href="/" class="text-3xl font-bold text-white">
+          CO<span class="text-[#c9a84c]">WORK</span>
+        </a>
+        <p class="text-gray-500 text-sm mt-4 max-w-xs leading-relaxed">
+          El espacio de trabajo premium diseñado para profesionales que no se
+          conforman con lo ordinario.
+        </p>
+        <div class="flex gap-3 mt-6">
+          {
+            ["Instagram", "LinkedIn", "Twitter"].map((s) => (
+              <a
+                href="#"
+                aria-label={s}
+                class="w-9 h-9 border border-white/10 flex items-center justify-center text-gray-500 hover:border-[#c9a84c] hover:text-[#c9a84c] transition-all duration-300 text-xs tracking-widest"
+              >
+                {s[0]}
+              </a>
+            ))
+          }
+        </div>
+      </div>
+
+      <div>
+        <h4
+          class="text-white font-semibold text-xs tracking-widest uppercase mb-5"
+        >
+          Navegación
+        </h4>
+        <ul class="space-y-3 text-gray-500 text-sm">
+          {
+            [
+              ["#benefits", "Beneficios"],
+              ["#gallery", "Espacios"],
+              ["#pricing", "Planes"],
+              ["#testimonials", "Testimonios"],
+            ].map(([href, label]) => (
+              <li>
+                <a href={href} class="hover:text-[#c9a84c] transition-colors">
+                  {label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div>
+        <h4
+          class="text-white font-semibold text-xs tracking-widest uppercase mb-5"
+        >
+          Contacto
+        </h4>
+        <ul class="space-y-3 text-gray-500 text-sm">
+          <li>📍 Tu dirección, Ciudad</li>
+          <li>📞 +123 456 7890</li>
+          <li>✉️ hola@tucoworking.com</li>
+          <li>🕐 Lun–Vie 8:00–20:00</li>
+        </ul>
+      </div>
+    </div>
+
+    <div
+      class="border-t border-white/5 pt-6 flex flex-col md:flex-row justify-between items-center gap-4 text-gray-600 text-xs"
+    >
+      <p>© {new Date().getFullYear()} CoWork. Todos los derechos reservados.</p>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-[#c9a84c] transition-colors">Privacidad</a
+        >
+        <a href="#" class="hover:text-[#c9a84c] transition-colors">Términos</a>
+      </div>
+    </div>
+  </div>
+</footer>

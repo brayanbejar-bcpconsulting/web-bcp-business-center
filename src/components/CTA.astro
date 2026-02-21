@@ -1,0 +1,71 @@
+---
+
+---
+
+<section id="contact" class="py-28 bg-[#0a0a0a] relative overflow-hidden">
+  <div
+    class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(201,168,76,0.06)_0%,transparent_70%)]"
+  >
+  </div>
+
+  <div class="relative max-w-4xl mx-auto px-6 text-center">
+    <p
+      class="text-[#c9a84c] tracking-[0.3em] uppercase text-sm font-medium mb-6"
+    >
+      Empieza hoy
+    </p>
+    <div class="w-16 h-px bg-[#c9a84c] mx-auto mb-8"></div>
+    <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+      ¿Listo para elevar tu<br />
+      <span class="text-[#c9a84c]">forma de trabajar?</span>
+    </h2>
+    <p class="text-gray-400 text-lg mb-10 max-w-xl mx-auto">
+      Únete a más de 500 profesionales que ya eligieron el mejor espacio de
+      coworking de la ciudad.
+    </p>
+
+    <div class="flex flex-col sm:flex-row gap-4 justify-center mb-14">
+      <a
+        href="mailto:hola@tucoworking.com"
+        class="bg-[#c9a84c] text-[#0a0a0a] font-semibold px-8 py-3 text-sm tracking-widest uppercase hover:bg-[#e2c47a] transition-all duration-300"
+      >
+        Agendar Tour Gratuito
+      </a>
+      <a
+        href="tel:+1234567890"
+        class="border border-[#c9a84c] text-[#c9a84c] font-semibold px-8 py-3 text-sm tracking-widest uppercase hover:bg-[#c9a84c] hover:text-[#0a0a0a] transition-all duration-300"
+      >
+        Llamar ahora
+      </a>
+    </div>
+
+    <div
+      class="flex flex-col sm:flex-row justify-center gap-8 text-sm text-gray-500"
+    >
+      {
+        [
+          "Sin permanencia",
+          "Primer mes con descuento",
+          "Tour gratuito sin compromiso",
+        ].map((item) => (
+          <span class="flex items-center gap-2">
+            <svg
+              class="w-4 h-4 text-[#c9a84c]"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 13l4 4L19 7"
+              />
+            </svg>
+            {item}
+          </span>
+        ))
+      }
+    </div>
+  </div>
+</section>
