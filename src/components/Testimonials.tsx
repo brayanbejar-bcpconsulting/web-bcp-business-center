@@ -283,7 +283,7 @@ export default function Testimonials() {
           </div>
 
           <motion.a
-            href="#contact"
+            href="#contact" 
             className="inline-flex items-center gap-2 bg-[#c9a84c] text-[#0a0a0a] font-semibold px-6 py-3 text-xs tracking-widest uppercase rounded-xl shrink-0"
             whileHover={{ backgroundColor: '#e2c47a', scale: 1.03 }}
             whileTap={{ scale: 0.97 }}
