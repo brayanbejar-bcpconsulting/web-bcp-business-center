@@ -1,0 +1,32 @@
+---
+import BreadcrumbSchema from "./BreadcrumbSchema.astro";
+
+const segments = Astro.url.pathname
+  .split("/")
+  .filter(Boolean);
+
+const items = [
+  { name: "Inicio", url: "https://bcpbusinesscenter.pe" },
+  ...segments.map((segment, index) => ({
+    name: segment.replace(/-/g, " "),
+    url:
+      "https://bcpbusinesscenter.pe/" +
+      segments.slice(0, index + 1).join("/"),
+  })),
+];
+---
+
+<nav aria-label="Breadcrumb" class="text-sm mb-6">
+  <ol class="flex gap-2 text-gray-400">
+    {items.map((item, index) => (
+      <li>
+        <a href={item.url} class="hover:text-white capitalize">
+          {item.name}
+        </a>
+        {index < items.length - 1 && <span>/</span>}
+      </li>
+    ))}
+  </ol>
+</nav>
+
+<BreadcrumbSchema items={items} />

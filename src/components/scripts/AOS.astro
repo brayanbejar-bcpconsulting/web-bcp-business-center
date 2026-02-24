@@ -1,0 +1,24 @@
+<!-- AOS CSS -->
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+/>
+
+<!-- AOS JS -->
+<script
+  src="https://unpkg.com/aos@2.3.4/dist/aos.js"
+  defer
+></script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    if (window.Aos) {
+      window.Aos.init({
+        duration: 800,
+        once: true,
+        easing: "ease-out-cubic",
+        offset: 80,
+      });
+    }
+  });
+</script>

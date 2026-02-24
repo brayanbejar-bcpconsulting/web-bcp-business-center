@@ -1,0 +1,25 @@
+---
+import { SITE } from "@config/site";
+---
+
+<script type="application/ld+json">
+  {JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "CoworkingSpace",
+    name: SITE.name,
+    description: SITE.description,
+    url: SITE.url,
+    telephone: SITE.phone,
+    priceRange: SITE.priceRange,
+    address: {
+      "@type": "PostalAddress",
+      ...SITE.address,
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: SITE.geo.latitude,
+      longitude: SITE.geo.longitude,
+    },
+    openingHours: SITE.openingHours,
+  })}
+</script>

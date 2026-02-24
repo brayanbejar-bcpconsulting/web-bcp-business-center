@@ -1,0 +1,14 @@
+---
+import { SITE } from "@config/site";
+---
+
+<script type="application/ld+json">
+  {JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: SITE.name,
+    url: SITE.url,
+    telephone: SITE.phone,
+    sameAs: Object.values(SITE.social).filter(Boolean),
+  })}
+</script>
